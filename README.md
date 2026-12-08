@@ -10,6 +10,7 @@
 - **Mytrus CRM** ([demo](https://mytrus-crm-demo.vercel.app) · [showcase](https://github.com/marcoagalvao/mytrus-crm-showcase)): the internal CRM that runs our studio, covering leads, clients, projects, payments, subscriptions and KPI dashboards.
 - **Education group, Brazil and France**: sole developer for 10–15 production websites and web apps. A landing page I built raised the client's monthly leads by 160%.
 - **[House Price Predictor](https://github.com/marcoagalvao/House-Price-Predictor)**: XGBoost model on the Ames Housing dataset with a scikit-learn pipeline and SHAP explanations, served with Streamlit (R² 0.935 on holdout).
+- **[Developer job market in Brazil](https://github.com/marcoagalvao/mercado-dev-brasil)**: hiring salaries for developers by state from official Novo CAGED data (297M records, 2020–2026), queried with BigQuery SQL and presented in a Looker Studio dashboard. In 2025 the median hiring salary was R$ 7,500 in São Paulo vs R$ 3,562 in Paraíba.
 
 Most of my client work lives in private repositories. The [case studies](https://www.marcogalvao.com.br/en) on my portfolio walk through the problem, the decisions and the results.
 
@@ -25,6 +26,6 @@ Most of my client work lives in private repositories. The [case studies](https:/
 **Frontend:** React, Next.js, TypeScript, Tailwind CSS
 **Backend & data:** Node.js, REST APIs, Supabase, PostgreSQL, SQL
 **Testing & delivery:** Vitest, Playwright, GitHub Actions, Vercel
-**Also:** Python (Pandas, scikit-learn), GA4, Google Tag Manager
+**Also:** Python (Pandas, scikit-learn), BigQuery, Looker Studio, GA4, Google Tag Manager
 
 🇧🇷 Portuguese (native) · 🇬🇧 English (professional working proficiency)

@@ -6,10 +6,17 @@
 
 ## What I work on
 
+### Products
+
 - **Kleron** ([kleron.com.br](https://kleron.com.br)): a multi-tenant asset management SaaS I designed and built from data model to launch. PostgreSQL row-level security for tenant isolation, four access roles, subscription billing, CSV/XLSX import and QR code labels. Next.js, TypeScript, Supabase.
 - **Mytrus CRM** ([demo](https://mytrus-crm-demo.vercel.app) · [showcase](https://github.com/marcoagalvao/mytrus-crm-showcase)): the internal CRM that runs our studio, covering leads, clients, projects, payments, subscriptions and KPI dashboards.
 - **Education group, Brazil and France**: sole developer for 10–15 production websites and web apps. A landing page I built raised the client's monthly leads by 160%.
+
+### Data and machine learning
+
+- **[Customer Churn Retention](https://github.com/marcoagalvao/customer-churn-retention)** ([live app](https://customer-churn-retention-marcoagalvao.streamlit.app)): a retention decision system, not just a churn model. Calibrated XGBoost (holdout ROC-AUC 0.847, PR-AUC 0.665), a profit-optimal targeting threshold that beats the default 0.5 by 19% in expected value, and SHAP explanations per customer. Streamlit app, FastAPI service, 39 tests and CI.
 - **[Ames Valuation Studio](https://github.com/marcoagalvao/House-Price-Predictor)** ([live app](https://house-price-predictor-marcoagalvao.streamlit.app)): automated home valuation with XGBoost (holdout MAE $12.3k, MAPE 7.6%), calibrated P10–P90 price ranges via conformal quantile regression (79.7% coverage) and SHAP explanations in dollars. Streamlit app, FastAPI service, 24 tests, CI and Docker.
+- **[Cyclistic Bike-Share Analysis](https://github.com/marcoagalvao/cyclistic-bike-share-analysis)** ([live dashboard](https://cyclistic-bike-share-analysis.streamlit.app)): 6.2M Chicago trips cleaned with a DuckDB SQL pipeline and a data-quality log, a sized casual-to-member opportunity (464k commute-like casual trips a year) and three measurable recommendations. 60 tests and CI.
 - **[Developer job market in Brazil](https://github.com/marcoagalvao/mercado-dev-brasil)**: hiring salaries for developers by state from official Novo CAGED data (297M records, 2020–2026), queried with BigQuery SQL and presented in a Looker Studio dashboard. In 2025 the median hiring salary was R$ 7,500 in São Paulo vs R$ 3,562 in Paraíba.
 
 Most of my client work lives in private repositories. The [case studies](https://www.marcogalvao.com.br/en) on my portfolio walk through the problem, the decisions and the results.

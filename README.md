@@ -9,8 +9,8 @@
 ### Products
 
 - **Kleron** ([kleron.com.br](https://kleron.com.br)): a multi-tenant asset management SaaS I designed and built from data model to launch. PostgreSQL row-level security for tenant isolation, four access roles, subscription billing, CSV/XLSX import and QR code labels. Next.js, TypeScript, Supabase.
-- **Mytrus CRM** ([demo](https://mytrus-crm-demo.vercel.app) · [showcase](https://github.com/marcoagalvao/mytrus-crm-showcase)): the internal CRM that runs our studio, covering leads, clients, projects, payments, subscriptions and KPI dashboards.
-- **Education group, Brazil and France**: sole developer for 10–15 production websites and web apps. A landing page I built raised the client's monthly leads by 160%.
+- **Mytrus CRM** ([demo](https://mytrus-crm-demo.vercel.app) · [showcase](https://github.com/marcoagalvao/mytrus-crm-showcase)): the internal CRM that runs our studio, covering the lead pipeline, clients, projects, billing, subscriptions, NPS and KPI dashboards. It replaced spreadsheets and Trello.
+- **Education group, Brazil and France**: sole developer for 10–15 production websites and web apps. A landing page I built raised the client's monthly leads by 160%. I also connected the website and lead flows to RD Station (marketing automation and CRM) and set up conversion tracking with GA4, Google Tag Manager and Meta Pixel.
 
 ### Data and machine learning
 
@@ -30,9 +30,10 @@ Most of my client work lives in private repositories. The [case studies](https:/
 
 ## Stack
 
-**Frontend:** React, Next.js, TypeScript, Tailwind CSS
-**Backend & data:** Node.js, REST APIs, Supabase, PostgreSQL, SQL
-**Testing & delivery:** Vitest, Playwright, CI/CD with GitHub Actions, Vercel, Docker
-**Also:** Python (Pandas, scikit-learn, XGBoost, FastAPI), BigQuery, Looker Studio, GA4, Google Tag Manager
+- **Frontend:** React, Next.js, Astro, TypeScript, Tailwind CSS
+- **Backend & data:** Node.js, PHP, REST APIs, Supabase, PostgreSQL, Prisma, Drizzle, SQL
+- **Testing & delivery:** Vitest, Playwright, CI/CD with GitHub Actions, Vercel, Docker
+- **CRM & automation:** RD Station, webhooks, Google Apps Script, GA4, Google Tag Manager, Meta Pixel
+- **Also:** Python (Pandas, scikit-learn, XGBoost, FastAPI), BigQuery, Looker Studio
 
 🇧🇷 Portuguese (native) · 🇬🇧 English (B2: fluent reading and listening)
